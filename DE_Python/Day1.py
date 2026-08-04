@@ -6,7 +6,7 @@ print("Day",1,"of Python", sep='$')
 #Custom Separators (sep='$'): Replaces the default space between print() arguments with a custom string (e.g., Day$1$of Python).'''
 
 print("Hello, Pradeepa" \
-" Welcome to Python Programming")
+"Welcome to Python Programming")
 print("""Hello, Pradeepa
  Welcome to Python Programming""")
 #Line Continuation (\): Allows you to break a long string onto the next line in your code editor without adding a line break in the actual printed output.'''
